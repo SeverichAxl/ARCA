@@ -52,9 +52,9 @@ describe('fixture RBAC del gateway', () => {
     const expected = expectedMatrix();
 
     expect(fixture).toEqual(expected);
-    expect(fixture.permisos).toHaveLength(38);
+    expect(fixture.permisos).toHaveLength(39);
     expect(fixture.roles).toHaveLength(7);
-    expect(fixture.roles.reduce((total, role) => total + role.permisos.length, 0)).toBe(81);
+    expect(fixture.roles.reduce((total, role) => total + role.permisos.length, 0)).toBe(82);
   });
 
   it('no referencia permisos inexistentes', () => {
